@@ -86,16 +86,20 @@ An executive dashboard was built in Power BI to summarize the findings visually,
 
 ## 📁 Repository Structure
 
-```
-├── README.md
-├── notebook/
-│   └── Layoff_Impact_on_Stock_Performance_AB_Test.ipynb
-├── data/
-│   └── layoffs_stock_analysis_final.csv
-└── dashboard/
-    ├── Layoff_Impact_Dashboard.pdf
-    └── dashboard_screenshot.png
-```
+| File | Contents |
+|---|---|
+| `Layoff_Impact_on_Stock_Performance_AB_Test.ipynb` | Full analysis |
+| `Cleaned_tech_layoffs.csv` | Layoff events after cleaning |
+| `layoffs_stock_analysis_final.csv` | The 55 events with stock returns |
+| `Layoff_Impact_Dashboard.pdf`, `dashboard.png` | Power BI dashboard |
+
+---
+
+## ⚠️ Limits
+
+- Companies chose their own layoff size, so this compares two groups. It is not a randomised experiment and cannot show cause.
+- Several events come from the same company, so the 55 returns are not fully independent.
+- With 21 and 34 events, only a large difference could have been detected.
 
 ---
 
